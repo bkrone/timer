@@ -3088,7 +3088,8 @@
       pool = pool.filter(function(c){ return c !== roulette.card; });
     }
     var card = pool.length ? pickOne(pool) : null;
-    var def = card ? cardTimerFor(card) : null;
+    var opts = card ? cardTimerOptions(card) : [];
+    var def = opts.length ? pickOne(opts) : null;
     if(def) return { card: card, type: def.type, cfg: def.cfg };
     var group = pickOne(ROULETTE);
     return { card: card, type: group.type, cfg: JSON.parse(JSON.stringify(pickOne(group.cfgs))) };
