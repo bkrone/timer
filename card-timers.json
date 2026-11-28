@@ -64,5 +64,7 @@
     { "type": "interval", "work": 20, "rest": 10, "rounds": 8, "sets": 5, "restBetweenSec": 90, "label": "Tabata style" }
   ],
 
-  "qr": { "type": "fortime" }
+  "qr": { "type": "fortime" },
+
+  "overdrive": { "type": "fortime" }
 }
