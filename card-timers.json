@@ -71,5 +71,5 @@
 
   "qr": { "type": "fortime" },
 
-  "cindy": { "type": "fortime" }
+  "cindy": { "type": "amrap", "minutes": 20 }
 }
